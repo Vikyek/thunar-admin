@@ -1,6 +1,6 @@
 # Maintainer: Local System Administrator
 pkgname=thunar-admin-git
-pkgver=4.21.6.256.g92d623b57
+pkgver=4.20.10.11.g061594531
 pkgrel=1
 pkgdesc="Thunar File Manager patched for UCA custom actions on admin:// URIs"
 arch=('x86_64')
