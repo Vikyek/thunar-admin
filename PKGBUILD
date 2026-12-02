@@ -1,6 +1,6 @@
 # Maintainer: Local System Administrator
-pkgname=thunar-admin-git
-pkgver=4.20.10.11.g061594531
+pkgname=thunar-admin
+pkgver=4.20.10
 pkgrel=1
 pkgdesc="Thunar File Manager patched for UCA custom actions on admin:// URIs"
 arch=('x86_64')
@@ -13,14 +13,10 @@ depends=(
 makedepends=('git' 'xfce4-dev-tools' 'glib2-devel' 'gobject-introspection' 'python')
 provides=('thunar')
 conflicts=('thunar')
-source=('git+https://gitlab.xfce.org/xfce/thunar.git#branch=xfce-4.20'
+source=("git+https://gitlab.xfce.org/xfce/thunar.git#tag=thunar-$pkgver"
         'patch_uca.py')
-sha256sums=('SKIP' 'SKIP')
-
-pkgver() {
-  cd "$srcdir/thunar"
-  git describe --long --tags 2>/dev/null | sed 's/^thunar-//;s/-/./g' || printf "r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short HEAD)"
-}
+sha256sums=('SKIP'
+            'a7abc2f9f34611889550415829332ca5c54e6c63f0c7df556cf635c4493c1975')
 
 prepare() {
   cd "$srcdir"

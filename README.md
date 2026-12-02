@@ -1,6 +1,8 @@
-# thunar-admin-git
+# thunar-admin
 
 Arch Linux package building Thunar with patches allowing User Customizable Actions (UCA) on `admin://` URIs.
+
+For the `-git` VCS variant tracking `xfce-4.20`, see [`thunar-admin-git`](https://github.com/Vikyek/thunar-admin-git).
 
 ## Installation
 
@@ -12,7 +14,7 @@ makepkg -si
 
 ## Support & Sponsorship
 
-`thunar-admin-git` is authored and maintained by **[Vikyek](https://github.com/Vikyek)** as an independent open-source project. Everything is 100% open-source, telemetry-free, and public.
+`thunar-admin` is authored and maintained by **[Vikyek](https://github.com/Vikyek)** as an independent open-source project. Everything is 100% open-source, telemetry-free, and public.
 
 <div align="center">
 
