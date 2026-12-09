@@ -7,7 +7,7 @@ arch=('x86_64')
 url="https://gitlab.xfce.org/xfce/thunar"
 license=('GPL-2.0-or-later' 'LGPL-2.1-or-later')
 depends=(
-  'exo' 'libxfce4ui' 'libpng' 'desktop-file-utils' 'libgudev'
+  'exo' 'libxfce4ui' 'libexif' 'libgudev'
   'libnotify' 'pcre2' 'hicolor-icon-theme' 'libglib-2.0.so'
 )
 makedepends=('git' 'xfce4-dev-tools' 'glib2-devel' 'gobject-introspection' 'python')
